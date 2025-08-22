@@ -2,7 +2,7 @@
 # Crear entorno virtual
      python -m venv venv
 # Instalar requerimientos
-        pip install /requirements.py
+        pip install -r requierements.txt
 # Probar la app
 ## Activar entorno virtual
         .\venv\Scripts\activate
