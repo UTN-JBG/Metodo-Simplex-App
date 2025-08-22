@@ -1,4 +1,9 @@
 # Metodo-Simplex-App
+##Tecnologias
+Python
+Django
+Bootstrap
+HTML
 # Crear entorno virtual
      python -m venv venv
 # Instalar requerimientos
